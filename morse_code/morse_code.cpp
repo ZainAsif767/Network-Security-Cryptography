@@ -61,7 +61,7 @@ const unordered_map<char, string> MorseCodeConverter::MORSE_CODE_DICT = {
 
 int main()
 {
-    string plaintext = "I AM ZAIN ASIF";
+    string plaintext = "AT FROM BACKSIDE";
     string morseCodeResult = MorseCodeConverter::textToMorse(plaintext);
 
     cout << "Plaintext: " << plaintext << endl;

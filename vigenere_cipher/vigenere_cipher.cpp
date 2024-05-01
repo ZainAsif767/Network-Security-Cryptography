@@ -66,8 +66,8 @@ string decrypt(const string &cipherText, const string &key)
 
 int main()
 {
-    string plainText = "SYEDZAINASIF";
-    string keyword = "UBIT";
+    string plainText = "MANNASBAIG";
+    string keyword = "LEAD";
 
     cout << "Plain Text: " << plainText << endl;
     cout << "keyword: " << keyword << endl;

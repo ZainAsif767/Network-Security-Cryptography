@@ -19,8 +19,8 @@ string encrypt(string text, int shift)
 
 int main()
 {
-    string text = "SYEDZAINASIF";
-    int shift = 4;
+    string text = "zainasif";
+    int shift = 3;
     cout << "Text : " << text;
     cout << "\nShift: " << shift;
     cout << "\nCipher: " << encrypt(text, shift);

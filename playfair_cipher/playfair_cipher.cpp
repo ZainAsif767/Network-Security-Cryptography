@@ -170,11 +170,11 @@ int main()
     char str[SIZE], key[SIZE];
 
     // Key to be encrypted
-    strcpy(key, "ALPHA");
+    strcpy(key, "PRIME");
     cout << "Key text: " << key << "\n";
 
     // Plaintext to be encrypted
-    strcpy(str, "zainasif");
+    strcpy(str, "annasbaighere");
     cout << "Plain text: " << str << "\n";
 
     // encrypt using Playfair Cipher

@@ -82,15 +82,15 @@ string decryptRailFence(string cipher, int key)
 int main()
 {
     cout << "Encryption: " << endl;
-    cout << encryptRailFence("stay at home", 2) << endl;
-    cout << encryptRailFence("synergates", 3) << endl;
-    cout << encryptRailFence("defend the software", 3) << endl;
+    cout << encryptRailFence("hardware", 2) << endl;
+    cout << encryptRailFence("github", 3) << endl;
+    cout << encryptRailFence("SoftwareEngineer", 3) << endl;
     cout << endl;
     // Now decryption of the same cipher-text
     cout << "Decryption: " << endl;
-    cout << decryptRailFence("sa thmtya oe", 2) << endl;
-    cout << decryptRailFence("sreyegtsna", 3) << endl;
-    cout << decryptRailFence("dnhoaeedtesfwrf  te", 3) << endl;
+    cout << decryptRailFence("hrwradae", 2) << endl;
+    cout << decryptRailFence("guihbt", 3) << endl;
+    cout << decryptRailFence("SwEnotaenierfrge", 3) << endl;
 
     return 0;
 }

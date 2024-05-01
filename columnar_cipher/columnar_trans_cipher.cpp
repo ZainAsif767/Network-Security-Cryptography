@@ -115,7 +115,7 @@ string decryptMessage(string cipher)
 int main(void)
 {
     /* message */
-    string msg = "Syed Zain Asif";
+    string msg = "Muhammad Annas Baig";
 
     setPermutationOrder();
 
